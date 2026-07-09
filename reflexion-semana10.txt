@@ -1,0 +1,8 @@
+Las metodologías ágiles permiten que las iniciativas comunitarias se desarrollen paso a paso, 
+adaptándose a las necesidades reales del territorio sin tener que esperar a que un proyecto esté
+totalmente finalizado para empezar a generar impacto. Por su parte, la automatización de procesos 
+repetitivos ayuda a reducir la carga operativa de los líderes, liberando un tiempo valioso que pueden 
+invertir en el trabajo directo con la comunidad. Al integrar canales accesibles y de uso cotidiano como Telegram,
+se democratiza la participación, facilitando que los jóvenes y ciudadanos reciban convocatorias de manera inmediata
+y clara. En conjunto, estas herramientas tecnológicas construyen procesos sociales más transparentes, participativos
+y conectados con la realidad local.

@@ -1,0 +1,19 @@
+Prioridad 1:
+Como comunero quiero reportar una afectación en mi parcela o fuente de agua con foto y ubicación 
+para que el cabildo la conozca y actúe.
+
+Prioridad 2
+:Como gobernador del cabildo quiero recibir una alerta al celular cuando llegue un reporte urgente para 
+coordinar con la guardia indígena.
+
+Prioridad 3:
+Como miembro de la guardia indígena quiero ver el estado de los reportes para hacerle seguimiento y 
+avisar a la comunidad si ya se atendió.
+
+Prioridad 4:
+Como familia de la comunidad quiero consultar un calendario de mingas y reuniones para organizarme y
+participar.
+
+Prioridad 5:
+Como secretario del cabildo quiero generar un informe en PDF 
+con los reportes del mes para presentarlo en la asamblea comunitaria.
